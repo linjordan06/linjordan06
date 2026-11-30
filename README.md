@@ -1,3 +1,1 @@
-Computer Science student at the University of Toronto
-
-Interested in Roblox game development (79K+ peak monthly active users) and building real user software. 
+Computer Science student at the University of Toronto focused on AI systems and Roblox game development(79K+ peak monthly active users).
