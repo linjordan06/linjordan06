@@ -1,5 +1,3 @@
-<p align="center">
-  <img src="https://media4.giphy.com/headers/GitHub/w8ZJLtJbmuph.gif" alt="GitHub Banner GIF" />
-</p>
+Computer Science student at the University of Toronto
 
-
+Interested in Roblox game development (79K+ peak monthly active users) and building real user software. 
